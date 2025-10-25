@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thiệp cưới Linh & Lân</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Georgia', serif;
+        background-color: #FDE2E4;
+        color: #5C3A21;
+        text-align: center;
+        line-height: 1.6;
+    }
+    .container {
+        max-width: 700px;
+        margin: 0 auto;
+        padding: 50px 20px;
+        background: rgba(255, 255, 255, 0.8);
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    h1, h2, h3 { margin: 10px 0; }
+    .names { font-size: 2em; font-weight: bold; }
+    .details { margin: 20px 0; font-size: 1.2em; }
+    .music-note { margin-top: 30px; font-style: italic; }
+    .image-placeholder {
+        width: 100%; height: 300px;
+        background-color: #F8C8D8;
+        border: 2px dashed #C97C7C;
+        display: flex; justify-content: center; align-items: center;
+        margin: 20px 0; font-size: 1.2em; color: #C97C7C;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>💌 Trân trọng kính mời</h2>
+    <p>Quý anh/chị và bạn bè đến chung vui cùng gia đình chúng tôi<br>trong ngày trọng đại của hai con:</p>
+
+    <div class="names">
+        👰 Vũ Thị Mỹ Linh <br>🤵 Trần Quang Lân
+    </div>
+
+    <div class="details">
+        💐 <strong>Thời gian:</strong> 15:00, ngày 01/11/2025 (12/9 âm lịch)<br>
+        🏛️ <strong>Địa điểm:</strong> Trung tâm tiệc cưới Xuân Thu
+    </div>
+
+    <div class="image-placeholder">Thêm ảnh của hai bạn ở đây</div>
+
+    <p>Sự hiện diện của quý vị là niềm vinh hạnh và niềm vui lớn lao cho gia đình chúng tôi.<br>Xin chân thành cảm ơn!</p>
+
+    <div class="music-note">🎵 Nhạc nền: “Beautiful in White” – Shane Filan</div>
+</div>
+
+<audio autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+  Trình duyệt của bạn không hỗ trợ thẻ audio.
+</audio>
+
+</body>
+</html>
